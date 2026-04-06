@@ -1,0 +1,43 @@
+## .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.log
+appsettings.*.json
+!appsettings.Development.json
+!appsettings.json
+
+## Database
+*.db
+*.db-shm
+*.db-wal
+
+## Logs
+logs/
+
+## Frontend Node
+node_modules/
+dist/
+.env.local
+.env.*.local
+
+## General
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+.vscode/extensions.json
+
+## Build outputs
+build/
+publish/
