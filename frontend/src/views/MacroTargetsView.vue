@@ -60,7 +60,14 @@ import apiClient from '../api/client'
 
 const authStore = useAuthStore()
 
-const newTarget = ref({
+const newTarget = ref<{
+  startDate: string
+  endDate: string
+  dailyCalories: number
+  dailyProtein: number
+  dailyCarbohydrates: number
+  dailyFat: number
+}>({
   startDate: new Date().toISOString().split('T')[0],
   endDate: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
   dailyCalories: 2000,

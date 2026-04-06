@@ -51,7 +51,7 @@ import apiClient from '../api/client'
 
 const authStore = useAuthStore()
 
-const newItem = ref({
+const newItem = ref<{ name: string; quantity: number; unit: string }>({
   name: '',
   quantity: 1,
   unit: 'pieces'

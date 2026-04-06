@@ -45,7 +45,7 @@ import { useRouter } from 'vue-router'
 const authStore = useAuthStore()
 const router = useRouter()
 
-const form = ref({
+const form = ref<{ email: string; password: string }>({
   email: '',
   password: ''
 })
